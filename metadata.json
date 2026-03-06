@@ -1,0 +1,5 @@
+{
+  "name": "Gerenciador do cartão da Leninha",
+  "description": "Aplicativo para gerenciar faturas de cartão de crédito compartilhadas, extraindo dados de fotos e enviando resumos por WhatsApp.",
+  "requestFramePermissions": []
+}
